@@ -111,7 +111,28 @@ export default function AboutSection({sx}) {
           />
           </Stack>
           <Box sx={{flex: 1}}/>
-          <Box sx={{borderRadius: 999, height: "80%", aspectRatio: "1 / 1", border: 3, color: "var(--primary)"}}/>
+          <Box
+            sx={{
+              borderRadius: "50%",
+              height: "80%",
+              aspectRatio: "1 / 1",
+              border: 2,
+              borderColor: "var(--primary)",
+              overflow: "hidden",
+            }}
+          >
+            <Box
+              component="img"
+              src="/src/assets/images/portrait.jpeg"
+              alt="Profile"
+              sx={{
+                width: "100%",
+                height: "100%",
+                objectFit: "cover",
+                objectPosition: "60% 30%",
+              }}
+            />
+          </Box>
         </Stack>
     </Box>
   );

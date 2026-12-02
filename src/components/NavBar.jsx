@@ -37,7 +37,21 @@ export default function NavBar({ sx }) {
   return (
     <Stack spacing={2} direction="row" sx={{alignItems: "center", backgroundColor: "var(--secondary)", ...sx}}>
       <Box></Box>
-      <Box sx={{height: "60%", aspectRatio: "1 / 1", border: 1}}></Box>
+      <Box sx={{height: "60%", borderRadius: "10%", aspectRatio: "1 / 1", overflow: "hidden", border: 1}}>
+        <Box
+          component="img"
+          src="/src/assets/images/portrait.jpeg"
+          alt="Profile"
+          sx={{
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
+            objectPosition: "60% 10%",
+            transform: "scale(1.1)",
+            transformOrigin: "left center",
+          }}
+        />
+      </Box>
       <Typography variant="secondary1">Tyler Wu</Typography>
       <Box sx={{flex: 1}} />
       <Stack spacing={5} direction="row">
