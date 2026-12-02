@@ -1,6 +1,7 @@
 import { Stack, Box, Button, Typography } from "@mui/material";
 
 import { useNavigation } from "../contexts/NavigationContext";
+import pfp from "../assets/images/pfp_portrait.jpeg";
 
 export default function NavBar({ sx }) {
   const { aboutRef, portfolioRef, contactRef, scrollToSection } = useNavigation();
@@ -40,7 +41,7 @@ export default function NavBar({ sx }) {
       <Box sx={{height: "60%", borderRadius: "10%", aspectRatio: "1 / 1", overflow: "hidden", border: 1}}>
         <Box
           component="img"
-          src="/src/assets/images/portrait.jpeg"
+          src={pfp}
           alt="Profile"
           sx={{
             width: "100%",

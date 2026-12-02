@@ -5,6 +5,7 @@ import EmailIcon from '@mui/icons-material/Email';
 
 import { useState } from "react";
 import { useNavigation } from "../contexts/NavigationContext";
+import pfp from "../assets/images/pfp_portrait.jpeg";
 
 export default function AboutSection({sx}) {
   const { aboutRef, portfolioRef, contactRef, scrollToSection } = useNavigation();
@@ -123,7 +124,7 @@ export default function AboutSection({sx}) {
           >
             <Box
               component="img"
-              src="/src/assets/images/portrait.jpeg"
+              src={pfp}
               alt="Profile"
               sx={{
                 width: "100%",
